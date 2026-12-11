@@ -8,7 +8,7 @@ Profissional de Administração, Finanças e Controladoria em transição para D
 - Consultas em SQL e automação com Python
 
 ## Projetos em destaque
-- Em breve: análise financeira com SQL
+- Análise Financeira com SQL
 
 ## Contato
 [LinkedIn](https://www.linkedin.com/in/rafaela-campos-2839582aa)
